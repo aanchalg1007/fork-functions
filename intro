@@ -1,0 +1,5 @@
+Welcome to TaskFlow Pro. 
+
+This project was created to solve the issue of "context switching" between the code editor and heavy project management web apps. 
+It provides a simple interface for logging daily tickets and is designed to be easily customized via a JSON config file. 
+Whether you are using this for personal automation or as a base for a team-wide dashboard, the goal is efficiency and total keyboard control.
